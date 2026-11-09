@@ -50,7 +50,7 @@ export const DATA = {
       start: "Apr 2025",
       end: "Present",
       description:
-        "At BiorBank I designed the AI agent infrastructure powering the product: LLM agents with RAG pipelines over on-chain and market data, guardrails, and multi-step orchestration that let users execute transactions in natural language. I engineered a durable transaction-processing runtime on BullMQ and Redis with automatic retries, dead-letter queues, and FCM notifications, reliably executing 10K+ transactions a day on a platform that moves real customer funds. I lead a team of 4 across mobile and backend, owning architecture, sprint planning, code review, and the technical roadmap for a multi-chain wallet supporting 20+ blockchains, and delivered frontend features with React and Redux.",
+        "At BiorBank I designed the AI agent infrastructure powering the product: LLM agents with RAG pipelines over on-chain and market data, guardrails, and multi-step orchestration that let users execute transactions in natural language. I engineered a durable transaction-processing runtime on BullMQ and Redis with automatic retries, dead-letter queues, and FCM notifications, reliably executing 10K+ transactions a day on a platform that moves real customer funds. I lead a team of 4 across mobile and backend, owning architecture, sprint planning, code review, and the technical roadmap for a multi-chain wallet supporting 20+ blockchains, and delivered frontend features with React and Redux. On the DevOps side, I set up CI/CD pipelines in GitHub Actions to test, build, and deploy services automatically, containerized backend services with Docker on Linux, and added monitoring and alerting for queue health, RPC node failures, and transaction latency to catch and resolve production incidents quickly.",
     },
     {
       company: "ZiTi",
@@ -61,7 +61,7 @@ export const DATA = {
       start: "Nov 2023",
       end: "Apr 2025",
       description:
-        "Built India's first digital catering platform, serving 300+ caterers on a scalable PostgreSQL schema with real-time subscriptions and offline-first sync. Architected 5 applications on Clean Architecture and MVVM with a shared data layer, cutting code duplication by 40%, and deployed serverless edge functions on Supabase and AWS Lambda for automated workflows, payments, and third-party integrations.",
+        "Built India's first digital catering platform, serving 300+ caterers on a scalable PostgreSQL schema with real-time subscriptions and offline-first sync. Architected 5 applications on Clean Architecture and MVVM with a shared data layer, cutting code duplication by 40%, and deployed serverless edge functions on Supabase and AWS Lambda for automated workflows, payments, and third-party integrations. Automated build and release pipelines for the apps and backend, managed environment configuration and secrets across staging and production, and set up logging and error tracking to debug production issues.",
     },
     {
       company: "Code Help",
