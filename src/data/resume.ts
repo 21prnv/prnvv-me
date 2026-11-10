@@ -123,7 +123,7 @@ export const DATA = {
       dates: "2026",
       active: true,
       description:
-        "One workspace to save media from public social posts. Paste a link from YouTube, Instagram, TikTok, Reddit, X, LinkedIn, Facebook, Pinterest, Vimeo and more, inspect the detected formats, and download video, photo, or audio in original quality as MP4, MKV, MP3, or a ZIP for galleries. No account needed, up to 1 GB per file, an hour of video, and 50-item galleries. Grew to 30,000+ users in its first 3 days and now serves 10,000+ visits a day.",
+        "One workspace to save media from public social posts. Paste a link from YouTube, Instagram, TikTok, Reddit, X, LinkedIn, Facebook, Pinterest, Vimeo and more, inspect the detected formats, and download video, photo, or audio in original quality as MP4, MKV, MP3, or a ZIP for galleries. No account needed, up to 1 GB per file, an hour of video, and 50-item galleries. Grew to 30,000+ users in its first 3 days, has since crossed 150,000+ users, and serves 10,000+ visits a day.",
       technologies: ["Next.js", "Typescript", "TailwindCSS"],
       link: "https://linktokeep.com/",
     },
