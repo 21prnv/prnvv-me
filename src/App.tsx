@@ -161,42 +161,28 @@ export default function App() {
       {/* story */}
       <div className="mt-6 space-y-5 text-body">
         <p>
-          i started coding on a keypad phone. no laptop, no ide, just a tiny
-          screen and way too much curiosity. i'd sit up at night writing little
-          programs on it because i genuinely wanted to know how things worked.
-        </p>
-        <p>that curiosity never left. it quietly turned into a whole career.</p>
-        <p>
-          today i'm a 22-year-old full-stack & ai engineer based in{" "}
-          <A href={DATA.locationLink}>pune</A>, india. i build across
-          react/next.js front ends, node and python services, and the
-          llm agents, rag pipelines, and durable queue-backed
-          runtimes that power them. i've spent the last few years shipping
-          end-to-end with founders at 5+ startups.
+          i started coding on a keypad phone. no laptop, just a tiny screen and
+          way too much curiosity. that curiosity turned into a career.
         </p>
         <p>
-          right now i'm at{" "}
-          <A href="https://biorlabs.com/">biorlabs</A>, where i lead a small team
-          building a multi-chain crypto wallet that supports 20+ blockchains.
-          i designed the ai agent infrastructure that lets people move money in
-          plain language, and a durable runtime on redis and bullmq that
-          reliably runs 10k+ transactions a day.
+          i'm a 22-year-old full-stack & ai engineer in{" "}
+          <A href={DATA.locationLink}>pune</A>, india, building react/next.js
+          apps, node and python services, and llm agents. i've shipped with
+          founders at 5+ startups.
         </p>
         <p>
-          on the side i can't stop building my own things. an ai that fights
-          misinformation, a visual way to chat with ai, a cli that answers your
-          terminal questions, a few apps used by thousands of people. some of
-          them worked, some didn't. i learned from all of them. these days i'm
-          building on the agent layer, teaching ai to actually do things instead
-          of just talking about them.
+          right now i lead a small team at{" "}
+          <A href="https://biorlabs.com/">biorlabs</A> on a multi-chain crypto
+          wallet. i built the ai agents that move money in plain language and
+          the runtime behind 10k+ transactions a day.
         </p>
         <p>
-          when i'm not at a keyboard, i farm. real farming, on real land back
-          home. it keeps me grounded, pun fully intended.
+          on the side i build my own things, a few used by thousands. lately
+          i'm teaching ai to actually do things, not just talk.
         </p>
         <p>
-          i'm still that curious kid, just with better tools now. if you're
-          building something interesting,{" "}
+          off the keyboard, i farm. real land, back home. if you're building
+          something interesting,{" "}
           <A href={`mailto:${DATA.contact.email}`}>say hi</A>.
         </p>
       </div>
