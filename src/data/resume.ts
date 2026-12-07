@@ -1,6 +1,4 @@
-// Mobile stack labels (kept in one place like the original resume)
-export const MOBILE_FRAMEWORK = "React Native";
-export const MOBILE_LANGUAGE = "Dart";
+import { MOBILE_TECH, ANDROID_TECH, MOBILE_LABEL } from "../config";
 
 export const DATA = {
   name: "Pranav Patil",
@@ -13,7 +11,7 @@ export const DATA = {
   description:
     "I'm a software engineer with a strong background in full-stack and mobile app development.",
   summary:
-    "I'm a 22-year-old passionate Software & AI Engineer. I've worked in 3+ startups where I collaborated directly with founders, leading and shipping end-to-end projects independently. My experience spans building high-impact applications, improving user engagement, and optimizing backend performance. Lately I've focused on AI engineering, building LLM agents, RAG pipelines, and agent orchestration that let users get things done through natural language. I've developed projects using React Native, Next.js, Redux, and modern AI tooling. Alongside my tech journey, I also pursue farming. I continue to explore new technologies and remain curious about learning. Always eager to build, learn, and innovate!",
+    `I'm a 22-year-old passionate Software & AI Engineer. I've worked in 3+ startups where I collaborated directly with founders, leading and shipping end-to-end projects independently. My experience spans building high-impact applications, improving user engagement, and optimizing backend performance. Lately I've focused on AI engineering, building LLM agents, RAG pipelines, and agent orchestration that let users get things done through natural language. I've developed projects using ${MOBILE_LABEL}, Next.js, Redux, and modern AI tooling. Alongside my tech journey, I also pursue farming. I continue to explore new technologies and remain curious about learning. Always eager to build, learn, and innovate!`,
   avatarUrl: "/meee.jpg",
   contact: {
     email: "pranavpatil6251@gmail.com",
@@ -37,7 +35,7 @@ export const DATA = {
     "Redux Toolkit", "React Query", "Zustand", "Bloc", "Getx", "Provider",
     "Jest", "Git", "CI/CD", "AWS", "Firebase", "MongoDB", "MySQL", "Redis",
     "GraphQL", "Apollo", "Tailwind CSS", "Bootstrap", "Material UI",
-    "Styled Components", "Sass", "Vite", MOBILE_LANGUAGE, MOBILE_FRAMEWORK,
+    "Styled Components", "Sass", "Vite", ...MOBILE_TECH,
     "Python", "FastAPI", "Postgres", "Docker", "Kubernetes", "C", "C++",
   ],
   work: [
@@ -78,12 +76,12 @@ export const DATA = {
       company: "TarotIt",
       href: "https://tarotit.com/",
       location: "Remote",
-      title: "React Native Developer Intern",
+      title: `${MOBILE_LABEL} Developer Intern`,
       logoUrl: "/tarotit.jpg",
       start: "Jul 2023",
       end: "Nov 2023",
       description:
-        "Collaborated closely with backend developers to seamlessly integrate APIs into the React Native application, and developed a user-friendly interface for a Tarot card reading feature. Implemented responsive design principles to ensure an optimal experience across devices.",
+        `Collaborated closely with backend developers to seamlessly integrate APIs into the ${MOBILE_LABEL} application, and developed a user-friendly interface for a Tarot card reading feature. Implemented responsive design principles to ensure an optimal experience across devices.`,
     },
     {
       company: "Tripo Saints",
@@ -123,7 +121,7 @@ export const DATA = {
       dates: "2026",
       active: true,
       description:
-        "One workspace to save media from public social posts. Paste a link from YouTube, Instagram, TikTok, Reddit, X, LinkedIn, Facebook, Pinterest, Vimeo and more, inspect the detected formats, and download video, photo, or audio in original quality as MP4, MKV, MP3, or a ZIP for galleries. No account needed, up to 1 GB per file, an hour of video, and 50-item galleries. Grew to 30,000+ users in its first 3 days, has since crossed 150,000+ users, and serves 10,000+ visits a day.",
+        "One workspace to save media from public social posts. Paste a link from YouTube, Instagram, TikTok, Reddit, X, LinkedIn, Facebook, Pinterest, Vimeo and more, inspect the detected formats, and download video, photo, or audio in original quality as MP4, MKV, MP3, or a ZIP for galleries. No account needed, up to 1 GB per file, an hour of video, and 50-item galleries. Grew to 30,000+ users in its first 3 days, has since crossed 150,000+ users. In the last 30 days it had 43,953 visitors, processed 14,029 links, and delivered 145 GB of files.",
       technologies: ["Next.js", "Typescript", "TailwindCSS"],
       link: "https://linktokeep.com/",
     },
@@ -213,7 +211,7 @@ export const DATA = {
       users: "500+ users",
       description:
         "A next-generation digital banking experience on Android (BiorBank) and iOS (BiorVault). Secure account management, seamless transactions, and a modern interface for everyday finance.",
-      technologies: [MOBILE_FRAMEWORK, "Kotlin", "Swift", MOBILE_LANGUAGE, "Android", "iOS"],
+      technologies: [...MOBILE_TECH, "Android", "iOS"],
       link: "https://play.google.com/store/apps/details?id=com.app.biorbankapp&hl=en",
       video:
         "https://biorlabs.com/static/media/biorvault%20launch.1baa8eb20b1d62a32ad5.mp4",
@@ -226,7 +224,7 @@ export const DATA = {
       users: "100+ users",
       description:
         "Scroll Guard helps you manage your social media time by limiting usage. Using Android's Accessibility Service, it frees you from endless scrolling so you can focus on what matters.",
-      technologies: [MOBILE_FRAMEWORK, "Kotlin", MOBILE_LANGUAGE, "Android", "Java"],
+      technologies: [...ANDROID_TECH, "Android", "Java"],
       link: "https://play.google.com/store/apps/details?id=com.scrollguard.app",
       video:
         "https://res.cloudinary.com/dqi42qbcr/video/upload/v1740306239/1729507721803_zbmu24.mp4",
@@ -239,20 +237,20 @@ export const DATA = {
       users: "500+ users",
       description:
         "An app designed to help couples deepen their bond: playful quizzes, shared widgets, thought-provoking prompts, and a more engaging video-calling experience.",
-      technologies: [MOBILE_FRAMEWORK, "Kotlin", MOBILE_LANGUAGE, "Android", "Supabase", "Firebase", "CashFree"],
+      technologies: [...ANDROID_TECH, "Android", "Supabase", "Firebase", "CashFree"],
       link: "https://play.google.com/store/apps/details?id=com.togethrly.coupleapp",
       video:
         "https://res.cloudinary.com/dqi42qbcr/video/upload/v1740306702/Untitled_video_-_Made_with_Clipchamp_9_lzakqc.mp4",
       image: "",
     },
     {
-      title: "Edvin",
+      title: "CET Prep",
       href: "https://play.google.com/store/apps/details?id=co.edvin.ufxxy",
       dates: "2024",
       users: "10,000+ users",
       description:
         "A learning app that delivers interactive lessons and personalized study experiences, helping students learn better on the go.",
-      technologies: [MOBILE_FRAMEWORK, "Kotlin", MOBILE_LANGUAGE, "Android"],
+      technologies: [...ANDROID_TECH, "Android"],
       link: "https://play.google.com/store/apps/details?id=co.edvin.ufxxy",
       image:
         "https://play-lh.googleusercontent.com/HjwNiBHKt5C1WOfZTEHIG9YLvmpG6kDfgU7nUJPIlcv16AAjKDY3QL6H9TK55iLglX0=w526-h296",
@@ -265,7 +263,7 @@ export const DATA = {
       users: "100+ users",
       description:
         "Empowers catering businesses to manage orders, menus, and customer interactions on the go, streamlining operations for modern caterers.",
-      technologies: [MOBILE_FRAMEWORK, "Kotlin", MOBILE_LANGUAGE, "Android"],
+      technologies: [...ANDROID_TECH, "Android"],
       link: "https://play.google.com/store/apps/details?id=com.adgnitio.ziticaterer&hl=en",
       image:
         "https://play-lh.googleusercontent.com/hy8ZZEZmDalm2il_dI_vLYRS7ouYOHmoYziCJThmE9bYwmq-RaoJghpgD1QQNwdGRU0=w526-h296",
@@ -278,7 +276,7 @@ export const DATA = {
       users: "500+ users",
       description:
         "Helps field employees track attendance, tasks, and assignments in real time, making day-to-day workforce management effortless.",
-      technologies: [MOBILE_FRAMEWORK, "Kotlin", MOBILE_LANGUAGE, "Android"],
+      technologies: [...ANDROID_TECH, "Android"],
       link: "https://play.google.com/store/apps/details?id=com.adgnitio.zitiworkforce&hl=en",
       image:
         "https://play-lh.googleusercontent.com/BprO2jiqTbBQXdo5Gay1V3cGfww3CH6p8AxvB2CSUSx4aSI235b1OgPYkli4GVetRQ=w526-h296",
@@ -291,7 +289,7 @@ export const DATA = {
       users: "100+ users",
       description:
         "Gives managers a unified dashboard to coordinate teams, assign tasks, and monitor performance across distributed workforces.",
-      technologies: [MOBILE_FRAMEWORK, "Kotlin", MOBILE_LANGUAGE, "Android"],
+      technologies: [...ANDROID_TECH, "Android"],
       link: "https://play.google.com/store/apps/details?id=com.adgnitio.zitiworkforceorganizer&hl=en",
       image:
         "https://play-lh.googleusercontent.com/Ud9v-ajG3URkL1m8_4I5N1I6IFlnkecZLY_Z8r7Oloqw2ard_o4KLdWJZcmhIT-D3Q=w526-h296",
@@ -304,7 +302,7 @@ export const DATA = {
       users: "100+ users",
       description:
         "Enables partners to manage leads, track commissions, and grow their business through a seamless mobile experience.",
-      technologies: [MOBILE_FRAMEWORK, "Kotlin", MOBILE_LANGUAGE, "Android"],
+      technologies: [...ANDROID_TECH, "Android"],
       link: "https://play.google.com/store/apps/details?id=com.adgnito.zitichannelpartner&hl=en",
       image:
         "https://play-lh.googleusercontent.com/UXxxuiJU4LJaWBmMMIZwcMiPym899IOzwFRajQF6jhC7f5PG4RHtPVdv5y6nqYn58WY=w526-h296",

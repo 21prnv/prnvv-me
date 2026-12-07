@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { DATA } from "./data/resume";
+import { MOBILE_LABEL } from "./config";
 import AudioWallpaper from "./components/AudioWallpaper";
 
 /* inline blue link */
@@ -17,7 +18,7 @@ function LinkList({
   items,
 }: {
   heading: string;
-  items: { name: string; href: string; note: string }[];
+  items: { name: string; href: string; note: string; demo?: string }[];
 }) {
   return (
     <section className="mt-12">
@@ -27,6 +28,11 @@ function LinkList({
           <li key={it.name} className="leading-relaxed">
             <A href={it.href}>{it.name}</A>
             <span className="text-body"> · {it.note}</span>
+            {it.demo && (
+              <span className="text-body">
+                {" "}(<A href={it.demo}>demo</A>)
+              </span>
+            )}
           </li>
         ))}
       </ul>
@@ -105,10 +111,11 @@ export default function App() {
   const s = DATA.contact.social;
 
   const projects = [
-    { name: "linktokeep", href: "https://linktokeep.com/", note: "save video, photo + audio from any public social post: 30k+ users in 3 days, 10k+ visits a day" },
-    { name: "clickproof", href: "https://clickproof.app", note: "ai end-to-end testing for mobile apps + websites: describe a journey, get video + proof" },
-    { name: "androclaw", href: "https://github.com/AndroClawD/AndroClaw", note: "an on-device agentic ai assistant for android, your phone but agentic" },
-    { name: "sola ai", href: "https://github.com/21prnv/sola-ai", note: "ai for your wallets: chat your way across chains, swaps, sends + markets" },
+    { name: "clickproof", href: "https://clickproof.app/", note: "agentic testing for web + apps", demo: "https://drive.google.com/file/d/1nimo-rSh8UsMIpb5XO9ry9Pp_nYJH8Es/view?usp=sharing" },
+    { name: "linktokeep", href: "https://linktokeep.com/", note: "save video, photo + audio from any public social post: 150k+ users, 44k visitors + 145 GB delivered in the last 30 days" },
+    { name: "sola ai", href: "https://github.com/21prnv/sola-ai", note: "ai wallet copilot", demo: "https://x.com/21prnv/status/2066082219131904161?s=20" },
+    { name: "keep", href: "https://github.com/21prnv/keep", note: "redis from scratch in go", demo: "https://x.com/21prnv/status/2079229860510380185?s=20" },
+    { name: "androclaw", href: "https://github.com/AndroClawD/AndroClaw", note: "on-device android ai agent", demo: "https://x.com/21prnv/status/2043240748364214722?s=20" },
     { name: "codedestate", href: "https://www.codedestate.com/", note: "real estate on-chain: fractional ownership, rentals + rwa trading" },
     { name: "biorswap", href: "https://www.biorswap.com/", note: "a multi-asset crypto exchange" },
     { name: "satyacheck ai", href: "https://satya-check.vercel.app/", note: "fights political propaganda + misinformation with ai" },
@@ -129,10 +136,10 @@ export default function App() {
 
   // order matches DATA.work, so descriptions/dates zip by index
   const work = [
-    { name: "biorlabs", href: "https://biorlabs.com/", note: "software engineer, leading a multi-chain crypto wallet (now)" },
-    { name: "ziti", href: "https://letsziti.com/", note: "founding engineer" },
+    { name: "biorlabs", href: "https://biorlabs.com/", note: "software engineer, built the agentic infra for a multi-chain crypto wallet (now)" },
+    { name: "ziti", href: "https://letsziti.com/", note: "founding engineer, built agentic infra + 5 apps for 300+ caterers" },
     { name: "codehelp", href: "https://www.codehelp.in/", note: "wrote 80+ articles on react + typescript" },
-    { name: "tarotit", href: "https://tarotit.com/", note: "react native developer intern" },
+    { name: "tarotit", href: "https://tarotit.com/", note: `${MOBILE_LABEL.toLowerCase()} developer intern` },
     { name: "tripo saints", href: "https://triposaints.com/", note: "full stack developer intern" },
   ].map((w, i) => ({
     ...w,
@@ -149,7 +156,6 @@ export default function App() {
         <A href={s.GitHub.url}>github</A>
         <A href={s.X.url}>twitter</A>
         <A href={s.LinkedIn.url}>linkedin</A>
-        <A href={s.Resume.url}>resume</A>
       </nav>
 
       {/* heading */}
@@ -167,8 +173,10 @@ export default function App() {
         <p>
           i'm a 22-year-old full-stack & ai engineer in{" "}
           <A href={DATA.locationLink}>pune</A>, india, building react/next.js
-          apps, node and python services, and llm agents. i've shipped with
-          founders at 5+ startups.
+          apps, {MOBILE_LABEL.toLowerCase()} mobile apps, node and python services, and llm agents. i've shipped with
+          founders at 5+ startups, building agentic infra at places like{" "}
+          <A href="https://biorlabs.com/">biorlabs</A> and{" "}
+          <A href="https://letsziti.com/">ziti</A>.
         </p>
         <p>
           right now i lead a small team at{" "}
