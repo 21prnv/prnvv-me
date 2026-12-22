@@ -111,7 +111,7 @@ export default function App() {
   const s = DATA.contact.social;
 
   const projects = [
-    { name: "clickproof", href: "https://clickproof.app/", note: "agentic testing for web + apps", demo: "https://drive.google.com/file/d/1nimo-rSh8UsMIpb5XO9ry9Pp_nYJH8Es/view?usp=sharing" },
+    { name: "clickproof", href: "https://clickproof.app/", note: "agentic testing for web + apps" },
     { name: "linktokeep", href: "https://linktokeep.com/", note: "save video, photo + audio from any public social post: 150k+ users, 44k visitors + 145 GB delivered in the last 30 days" },
     { name: "sola ai", href: "https://github.com/21prnv/sola-ai", note: "ai wallet copilot", demo: "https://x.com/21prnv/status/2066082219131904161?s=20" },
     { name: "keep", href: "https://github.com/21prnv/keep", note: "redis from scratch in go", demo: "https://x.com/21prnv/status/2079229860510380185?s=20" },
